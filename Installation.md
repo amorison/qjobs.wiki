@@ -41,6 +41,13 @@ which is our next destination:
 If everything went well, you should see an installation script named `install.sh`.
 You can run it immediately.
 
+    ./install.sh
+
+To uninstall `qjobs`, use the `-u` option of the same script:
+
+    ./install.sh -u
+
+
 By default, the installation script does the following:
 
 - create a `qjobs` directory in `~/.local/share` where the Python modules are

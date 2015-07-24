@@ -31,7 +31,7 @@ total number of job as well as the number of jobs per state are displayed at
 the end.
 
 Of course, this formatting is completely customizable, with a config
-file or temporalily via command line options. If you prefer, you can cut the
+file or temporarily via command line options. If you prefer, you can cut the
 job name, display the domain of the queue, count the jobs grouped by the number of
 elapsed days since start/submission, etc.
 
