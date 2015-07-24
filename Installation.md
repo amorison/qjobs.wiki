@@ -10,10 +10,6 @@ By default, the installation script does the following:
 You can customize the installation process by editing the first lines of the
 script before running it.
 
-__Please use the `$HOME` variable instead of `~` if you change any of these
-locations.  They are expanded and pasted in the installed script, which would
-not be possible with the `~` symbol.__
-
 The variable `linkDir` is the directory where the link to the main module
 will be created.  Its default value is `"$HOME/bin"`. You may want to choose a
 directory which is in your path.
