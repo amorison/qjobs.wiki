@@ -1,3 +1,46 @@
+First, you need to get a copy of this GitHub repository. You can download an
+archive with the [Download
+ZIP](https://github.com/amorison/qjobs/archive/master.zip) button on the main
+page.
+
+However, cloning the actual git repository will allow you to keep your copy
+up-to-date more easily. See the "Update" page of this wiki. I tried to explain
+things clearly even for a git-newbie. I hope that goal is achieved, please let
+me know if this isn't the case.  If you don't know at all what git is (or if you
+need a quick reminder), it might be worth that you take a quick look at [this
+wonderful
+documentation](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control),
+the first chapter should give you the necessary basis to understand what is
+going on.
+
+To clone the repository, use the following command:
+
+    git clone --recursive https://github.com/amorison/qjobs.git
+
+The `--recursive` option asks git to "clone" also submodules, useful here to
+get a local copy of the wiki. You can omit it if you don't want to copy the
+wiki locally. If you change your mind and want to add the wiki to an existing
+clone, run the following commands:
+
+    git submodule init
+    git submodule update
+
+See [this documentation](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
+if you want to know more about submodules.
+
+If you want to use the [SSH
+protocol](https://help.github.com/articles/generating-ssh-keys/) instead of
+https, use this adress to perform the clone:
+`git@github.com:amorison/qjobs.git`.
+
+Anyway, the cloning will create a `qjobs` directory in your current directory,
+which is our next destination:
+
+    cd qjobs
+
+If everything went well, you should see an installation script named `install.sh`.
+You can run it immediately.
+
 By default, the installation script does the following:
 
 - create a `qjobs` directory in `~/.local/share` where the Python modules are
