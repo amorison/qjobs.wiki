@@ -1,3 +1,5 @@
+# Downloading
+
 First, you need to get a copy of this GitHub repository. You can download an
 archive with the [Download
 ZIP](https://github.com/amorison/qjobs/archive/master.zip) button on the main
@@ -33,6 +35,8 @@ protocol](https://help.github.com/articles/generating-ssh-keys/) instead of
 https, use this adress to perform the clone:
 `git@github.com:amorison/qjobs.git`.
 
+# Installation - Uninstallation
+
 Anyway, the cloning will create a `qjobs` directory in your current directory,
 which is our next destination:
 
@@ -47,6 +51,7 @@ To uninstall `qjobs`, use the `-u` option of the same script:
 
     ./install.sh -u
 
+# Customization
 
 By default, the installation script does the following:
 
@@ -61,7 +66,7 @@ You can customize the installation process by editing the first lines of the
 script before running it.
 
 The variable `linkDir` is the directory where the link to the main module
-will be created.  Its default value is `"$HOME/bin"`. You may want to choose a
+will be created.  Its default value is `~/bin`. You may want to choose a
 directory which is in your path.
 
 The variable `linkName` is the name of the said link. Its default value is
@@ -69,10 +74,10 @@ The variable `linkName` is the name of the said link. Its default value is
 `qjobs` to launch the program.
 
 The variable `installDir` is the name of the directory where the Python modules
-will be copied. Its default value is `"$HOME/.local/share"`.
+will be copied. Its default value is `~/.local/share`.
 
 The variable `configDir` is the name of the directory where the config file
-will be copied. Its default value is `"$HOME/.config"`.
+will be copied. Its default value is `~/.config`.
 
 You can force the location of the `qstat` program with the `qstatCmd` variable.
 
