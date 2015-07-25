@@ -35,4 +35,5 @@ file or temporarily via command line options. If you prefer, you can cut the
 job name, display the domain of the queue, count the jobs grouped by the number of
 elapsed days since start/submission, etc.
 
-For a complete list of options, see the "Documentation and Examples" wiki page.
+For a complete list of options, see the [Documentation and Examples wiki
+page](https://github.com/amorison/qjobs/wiki/Documentation-and-Examples).

@@ -6,10 +6,11 @@ ZIP](https://github.com/amorison/qjobs/archive/master.zip) button on the main
 page.
 
 However, cloning the actual git repository will allow you to keep your copy
-up-to-date more easily. See the "Update" page of this wiki. I tried to explain
-things clearly even for a git-newbie. I hope that goal is achieved, please let
-me know if this isn't the case.  If you don't know at all what git is (or if you
-need a quick reminder), it might be worth that you take a quick look at [this
+up-to-date more easily. See the [Update page of this
+wiki](https://github.com/amorison/qjobs/wiki/Update). I tried to explain things
+clearly even for a git-newbie. I hope that goal is achieved, please let me know
+if this isn't the case.  If you don't know at all what git is (or if you need a
+quick reminder), it might be worth that you take a quick look at [this
 wonderful
 documentation](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control),
 the first chapter should give you the necessary basis to understand what is
@@ -32,8 +33,9 @@ if you want to know more about submodules.
 
 If you want to use the [SSH
 protocol](https://help.github.com/articles/generating-ssh-keys/) instead of
-https, use this adress to perform the clone:
-`git@github.com:amorison/qjobs.git`.
+https, use this command to perform the clone:
+
+    git clone --recursive git@github.com:amorison/qjobs.git
 
 # Installation - Uninstallation
 
