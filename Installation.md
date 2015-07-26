@@ -58,11 +58,11 @@ To uninstall `qjobs`, use the `-u` option of the same script:
 
 By default, the installation script does the following:
 
-- create a `qjobs` directory in `~/.local/share` where the Python modules are
+- creates a `qjobs` directory in `~/.local/share` where the Python modules are
   copied;
-- create a `qjobs` directory in `~/.config` where the default config file is
+- creates a `qjobs` directory in `~/.config` where the default config file is
   put;
-- create a symbolic link named `qjobs` in `~/bin` which points toward the main
+- creates a symbolic link named `qjobs` in `~/bin` which points toward the main
   module in `~/.local/share`.
 
 You can customize the installation process by editing the first lines of the
