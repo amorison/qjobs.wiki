@@ -45,7 +45,8 @@ which is our next destination:
     cd qjobs
 
 If everything went well, you should see an installation script named `install.sh`.
-You can run it immediately.
+You can run it immediately, or take a look at the [customization
+instructions](https://github.com/amorison/qjobs/wiki/Installation#customization).
 
     ./install.sh
 
