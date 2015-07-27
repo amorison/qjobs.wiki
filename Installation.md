@@ -87,6 +87,10 @@ You can force the location of the `qstat` program with the `qstatCmd` variable.
 You can set the editor which will be used to edit the config file with the `-e`
 option with the `editor` variable.
 
+If you already have a config file which set the value of `qstat_cmd` and/or
+`editor`, these values replace the ones specified in the install script for
+`qstatCmd` and/or `editor`.
+
 Finally, you can also force the location of the Python interpretor with the
 `pythonCmd` and `pythonVersion` variables. For example, if you have a fancy
 Python 2 interpretor located in `/opt/bin/myPython`, you could force its use
