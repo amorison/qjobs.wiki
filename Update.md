@@ -5,6 +5,8 @@ again](https://github.com/amorison/qjobs/wiki/Update) and erase your previous
 copy of qjobs. The following explanations assume you have a clone of the git
 repository.
 
+# Smooth update
+
 To update your repository, use the following command:
 
     git pull origin master
@@ -17,6 +19,8 @@ a line which look like the following:
 (where the number will vary depending on the state of your local and the remote
 repositories). In this case, you just need to run the installation script to
 update the installed version of qjobs: `./install.sh`.
+
+# Minor conflict
 
 However, as the installation script `install.sh` modify itself to keep your
 installation settings (such as your favorite editor), a conflict may appear.
@@ -39,3 +43,30 @@ Finally, you just have to run the installation script to complete the update:
 `./install.sh`. To satisfy your curiosity about the stashing process, here is
 [a useful
 link](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning).
+
+# For advanced users
+
+In the case where you have modified some stuffs in the installation script
+which are under the "DO NOT change anything under this line unless you know
+what you are doing" line, it is very likely that some changes you made will
+no longer make sense with the last version of the installation script.
+
+After stashing the local changes and merging the fetched files, you can
+see which modifications to the last version would be made if you apply
+the stashed changes with the command:
+
+    git diff -R stash
+
+If they are many changes that are not relevant anymore, you may want to
+create a new branch with the stashed version and then use the merge tools
+provided by Git to recover some useful changes you made. A branch can be
+created from the stash with the following command:
+
+    git stash branch foo
+
+where `foo` is the name of the created branch.
+
+In the case where the changes you made doesn't make sense at all or you don't
+want to loose time to recover them, you can erase the stashed version with:
+
+    git stash drop
