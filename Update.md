@@ -40,9 +40,8 @@ is done with the following commands:
     git stash pop
 
 Finally, you just have to run the installation script to complete the update:
-`./install.sh`. To satisfy your curiosity about the stashing process, here is
-[a useful
-link](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning).
+`./install.sh`. [More info about the stashing
+process](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning).
 
 # For advanced users
 
