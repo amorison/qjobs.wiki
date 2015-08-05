@@ -10,6 +10,29 @@ then done according to the wanted format.
 
 ## `-i, --items`
 
+Display the list of available items and their description and exit. An _item_
+is any piece of information you can get about a job (e.g. its ID or its name).
+
+`qjobs -i` gives:
+
+    i: job id
+    p: job priority
+    n: job name
+    o: job owner
+    s: job state
+    t: job start/submission time
+    e: elapsed time since start/submission
+    q: queue name without domain
+    d: queue domain
+    k: queue name with domain
+    r: requested queue(s)
+    l: number of slots used
+
+Several options expect you feed them with a list of items. In this
+documentation, if the argument descriptor for an option is `ITEMS`,
+it means you have to provide a string containing the wanted items
+(`inseq` for example).
+
 ## `-o, --out [ITEMS]`
 
 ## `-t, --total [ITEMS]`
