@@ -8,7 +8,15 @@ then done according to the wanted format.
 
 # Output options
 
-`--items`, `--out`, `--total`, `--users`, `--file`
+## `-i, --items`
+
+## `-o, --out [ITEMS]`
+
+## `-t, --total [ITEMS]`
+
+## `-u, --users [USR1,USR2,...]`
+
+## `-f, --file FILE`
 
 # Formatting options
 
