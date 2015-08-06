@@ -33,7 +33,7 @@ documentation, if the argument descriptor for an option is `ITEMS`,
 it means you have to provide a string containing the wanted items
 (`inseq` for example).
 
-## `-o, --out [ITEMS]`
+## `-o, --out  [ITEMS]`
 
 Set the items used for the main output. The columns are outputted in the order
 of the list. You can ask for the same item many times. By default, the width of
@@ -42,17 +42,36 @@ fields are left-aligned. You can set your own format with the `--out_format`
 option. If no ITEMS are provided, the main output is left empty (handy if you
 only need some "total" stats, e.g. the number of running jobs).
 
-## `-t, --total [ITEMS]`
+## `-t, --total  [ITEMS]`
 
-## `-u, --users [USR1,USR2,...]`
+## `-u, --users  [USR1,USR2,...]`
 
-## `-f, --file FILE`
+## `-f, --file  FILE`
 
 # Formatting options
 
-`--reverse`, `--sort`, `--elapsed_format`, `--sep`, `--out_format`,
-`--width_tot` `--sep_tot`, `--mute`
+## `--mute`
+
+## `-r, --reverse`
+
+## `-s, --sort ITEMS`
+
+## `--sep  SEP`
+
+## `-O, --out_format  [FMT]`
+
+## `--sep_tot  SEP`
+
+## `--width_tot  INT`
+
+## `--elapsed_format  FMT`
 
 # Configuration options
 
-`--config`, `--default_config`, `--edit_config`, `--edit_interactive`
+## `-c, --config  [FILE]`
+
+## `--default_config`
+
+## `-e, --edit_config`
+
+## `-E, --edit_interactive`
