@@ -35,6 +35,13 @@ it means you have to provide a string containing the wanted items
 
 ## `-o, --out [ITEMS]`
 
+Set the items used for the main output. The columns are outputted in the order
+of the list. You can ask for the same item many times. By default, the width of
+the columns are set according to the longest value in the job list and the
+fields are left-aligned. You can set your own format with the `--out_format`
+option. If no ITEMS are provided, the main output is left empty (handy if you
+only need some "total" stats, e.g. the number of running jobs).
+
 ## `-t, --total [ITEMS]`
 
 ## `-u, --users [USR1,USR2,...]`
