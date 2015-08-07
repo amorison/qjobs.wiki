@@ -46,6 +46,10 @@ only need some "total" stats, e.g. the number of running jobs).
 
 ## `-u, --users  [USR1,USR2,...]`
 
+Specify the users for who you want to see the jobs. The usernames
+have to be comma separated, _without_ spaces. If you give an empty list, you
+will get the jobs from all users.
+
 ## `-f, --file  FILE`
 
 # Formatting options
