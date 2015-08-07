@@ -65,6 +65,8 @@ avoid useless emails if you use `qjobs` in a cron table.
 
 ## `-r, --reverse`
 
+If used, the total output is before the main output (instead of after).
+
 ## `-s, --sort ITEMS`
 
 ## `--sep  SEP`
