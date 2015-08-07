@@ -60,6 +60,9 @@ real situation.
 
 ## `--mute`
 
+No output if there is no running or pending job. This option could be useful to
+avoid useless emails if you use `qjobs` in a cron table.
+
 ## `-r, --reverse`
 
 ## `-s, --sort ITEMS`
