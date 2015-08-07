@@ -52,6 +52,10 @@ will get the jobs from all users.
 
 ## `-f, --file  FILE`
 
+Use an existing xml file (as given by `qstat -xml`) instead of calling `qstat`.
+This option exists only for debugging purposes, you probably won't need it in a
+real situation.
+
 # Formatting options
 
 ## `--mute`
