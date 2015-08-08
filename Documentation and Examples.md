@@ -83,8 +83,26 @@ If used, the total output is before the main output (instead of after).
 
 ## `-c, --config  [FILE]`
 
+Use `FILE` as config file instead of the main config file. If no file is given,
+the current config (taking command line arguments into accounts) is displayed
+formatted as a valid config file. This is useful to create a new config file.
+
 ## `--default_config`
+
+The main config file is filled with the default value for each option.
 
 ## `-e, --edit_config`
 
+Open the main config file in the editor.
+
 ## `-E, --edit_interactive`
+
+Edit the main config file in an interactive way. For each option, the following
+prompt is displayed:
+
+    option_name: current_value (default_value)>
+
+You can then type the new value you want and hit enter to validate.  If you
+provide an empty string, the current value is kept. If you type a single `x`,
+the value is set to the default. If you want to set an actual empty string or
+an actual `x`, make sure to add one space before hitting the enter key.
