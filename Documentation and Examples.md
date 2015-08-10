@@ -95,19 +95,19 @@ values for the following variables (all in the `Defaults` section):
 
 Variable | Default value | Comments
 ---------|---------------|---------
-`out` | instq | See `-o` option
-`total` | s | See `-t` option
-`sort` | ips | See `-s` option
-`reversed_itms` | psl | List of item sorted by descending order
-`out_format` |  | See `-O` option
-`start_format` | {Y}-{m}-{d} {H}:{M}:{S} | _to do_
-`elapsed_format` | {H:03d}:{m:02d} ({D:.2f} days) | _to do_
-`width_tot` | 120 | See `--width_tot` option
-`sep_tot` | [     ] | See `--sep_tot` option
-`sep` | [   ] | See `--sep` option
-`users` | adrien | See `-u` option
-`editor` | vim | Editor used by `-e` option
-`qstat_cmd` | qstat | Command launched as qstat
+`out` | `instq` | See `-o` option
+`total` | `s` | See `-t` option
+`sort` | `ips` | See `-s` option
+`reversed_itms` | `psl` | List of item sorted by descending order
+`out_format` | `` | See `-O` option
+`start_format` | `{Y}-{m}-{d} {H}:{M}:{S}` | _to do_
+`elapsed_format` | `{H:03d}:{m:02d} ({D:.2f} days)` | _to do_
+`width_tot` | `120` | See `--width_tot` option
+`sep_tot` | `[     ]` | See `--sep_tot` option
+`sep` | `[   ]` | See `--sep` option
+`users` | `$USER` | See `-u` option
+`editor` | `vim` | Editor used by `-e` option
+`qstat_cmd` | `qstat` | Command launched as qstat
 
 
 ## `-c, --config  [FILE]`
