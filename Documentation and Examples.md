@@ -69,6 +69,15 @@ If used, the total output is before the main output (instead of after).
 
 ## `-s, --sort ITEMS`
 
+Sort job list of the main output according to the given items. The sortings are
+made in the order you provide the items. For exemple, if the provided list of
+items is `ips`, it means that the jobs are sorted first by ID, then by priority
+and finally by state. Hence, you will get a list sorted by state, and the jobs
+with same state are sorted by priority. If two jobs have the same priority,
+they are sorted by ID. The sortings are made in ascending order, except for the
+items specified in the `reversed_itms` list (`psl` by default) which are sorted
+in descending order (see Configuration options).
+
 ## `--sep  SEP`
 
 ## `-O, --out_format  [FMT]`
